@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  --font-manrope: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  --font-lora: Georgia, "Times New Roman", serif;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: #f8faf7; color: #17241d; }
+button, a, input { -webkit-tap-highlight-color: transparent; }
+::selection { background: #cfe7d7; color: #123d2b; }
+:focus-visible { outline: 3px solid #87c6a2; outline-offset: 3px; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; transition-duration: .01ms !important; }
+}
