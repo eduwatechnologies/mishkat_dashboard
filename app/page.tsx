@@ -10,7 +10,6 @@ import {
   Headphones,
   HeartHandshake,
   MoonStar,
-  Play,
   TimerReset,
 } from "lucide-react";
 
@@ -66,17 +65,21 @@ export default function HomePage() {
             <p className="mt-6 max-w-xl text-lg leading-8 text-ink/65">
               A calm, ad-free companion for the Uthmani mushaf, word-by-word recitation, prayer times, Qibla and gentle daily reminders.
             </p>
-            <div className="mt-8 flex flex-wrap gap-3">
+            <div className="mt-8 flex flex-wrap items-center gap-3">
               <a href="https://play.google.com/store/apps/details?id=com.sodiqabdulazeez.mishkatquran" target="_blank" rel="noopener" className="flex h-14 items-center gap-3 rounded-2xl bg-[#0d1f16] px-5 text-white shadow-soft transition hover:-translate-y-1">
-                <Play size={24} fill="currentColor" />
+                <Image src="/assets/playstore.png" alt="" width={26} height={26} className="h-[26px] w-[26px]" />
                 <span><small className="block text-[9px] font-bold uppercase tracking-widest text-white/65">Get it on</small><b className="block text-sm">Google Play</b></span>
               </a>
+              {/* <div aria-disabled="true" title="Coming soon" className="flex h-14 cursor-not-allowed items-center gap-3 rounded-2xl bg-[#0d1f16] px-5 text-white opacity-55">
+                <Image src="/assets/appstore.png" alt="" width={26} height={26} className="h-[26px] w-[26px]" />
+                <span><small className="block text-[9px] font-bold uppercase tracking-widest text-white/70">Coming soon</small><b className="block text-sm">App Store</b></span>
+              </div> */}
               <Link href="#features" className="flex h-14 items-center gap-2 rounded-2xl border border-emerald/15 bg-white px-5 text-sm font-bold text-emerald transition hover:border-emerald/30 hover:bg-mint">
                 Explore features <ArrowRight size={17} />
               </Link>
             </div>
           </div>
-          <div className="relative mx-auto w-full max-w-[470px]">
+          <div className="relative mx-auto w-full max-w-[340px]">
             <div className="absolute inset-8 rounded-full bg-emerald/10 blur-3xl" />
             <div className="relative rotate-[2deg] rounded-[42px] border-[9px] border-[#10291c] bg-[#10291c] p-1.5 shadow-[0_32px_70px_rgba(18,61,43,.24)]">
               <Image src="/assets/screen1.jpeg" alt="Mishkat home screen" width={900} height={1950} className="h-auto w-full rounded-[31px]" priority />
@@ -149,7 +152,9 @@ export default function HomePage() {
       <footer className="border-t border-emerald/10">
         <div className="mx-auto flex max-w-7xl flex-col gap-6 px-5 py-8 text-sm text-ink/55 md:flex-row md:items-center md:justify-between lg:px-8">
           <Link href="/" className="flex items-center gap-2 font-serif text-lg font-bold text-forest"><Image src="/assets/logo.png" alt="" width={30} height={30} className="rounded-lg" /> Mishkat</Link>
-          <nav className="flex gap-5"><Link href="/privacy" className="hover:text-emerald">Privacy</Link><Link href="#features" className="hover:text-emerald">Features</Link><Link href="/dashboard" className="hover:text-emerald">Dashboard</Link></nav>
+          <nav className="flex gap-5"><Link href="/privacy" className="hover:text-emerald">Privacy</Link><Link href="#features" className="hover:text-emerald">Features</Link>
+          {/* <Link href="/dashboard" className="hover:text-emerald">Dashboard</Link> */}
+          </nav>
         </div>
       </footer>
     </main>
